@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lailani Zhulmi - Growth Marketing & Digital Strategy Lead</title>
+  <meta name="description" content="One-page portfolio of Lailani Zhulmi, Growth Marketing & Digital Strategy Lead." />
+  <style>
+    :root{
+      --canvas:#F7EDE1;
+      --ink:#211815;
+      --muted:#6B5A53;
+      --terracotta:#AA6A58;
+      --burgundy:#5A0303;
+      --deep-green:#06370D;
+      --sage:#617063;
+      --sage-soft:#E2E7DF;
+      --line:rgba(33,24,21,.16);
+      --champagne:#D9C2AE;
+      --white:#FFF9F1;
+      --shadow:0 22px 60px rgba(33,24,21,.13);
+      --soft-shadow:0 12px 32px rgba(33,24,21,.10);
+      --radius-lg:34px;
+      --radius-md:22px;
+      --radius-sm:14px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      background:var(--canvas) url('assets/paper_texture.jpg') repeat;
+      color:var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      line-height:1.55;
+      letter-spacing:-.02em;
+    }
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%;height:auto}
+    .shell{width:min(1180px, calc(100% - 48px));margin:0 auto}
+    .grain{position:fixed;inset:0;pointer-events:none;opacity:.25;mix-blend-mode:multiply;background-image:radial-gradient(rgba(90,3,3,.07) 1px, transparent 1px);background-size:22px 22px;z-index:999}
+    .nav{
+      position:sticky;top:0;z-index:100;background:rgba(247,237,225,.82);backdrop-filter: blur(18px);
+      border-bottom:1px solid var(--line);
+    }
+    .nav-inner{height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+    .brand-mark{width:36px;height:36px;border-radius:50%;background:var(--burgundy);color:var(--canvas);display:grid;place-items:center;font-family:Georgia,serif;font-weight:800;letter-spacing:-.08em;font-size:17px;box-shadow: inset 0 0 0 1px rgba(255,255,255,.25)}
+    .nav-links{display:flex;align-items:center;gap:20px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:rgba(33,24,21,.72);font-weight:650}
+    .nav-links a{position:relative;padding:8px 0}
+    .nav-links a:after{content:"";position:absolute;left:0;bottom:3px;width:0;height:1px;background:var(--burgundy);transition:.25s}
+    .nav-links a:hover:after{width:100%}
+    .nav-cta{background:var(--deep-green);color:var(--canvas);padding:10px 16px;border-radius:999px;font-weight:750;box-shadow:var(--soft-shadow)}
+    .hero{padding:62px 0 72px;position:relative;overflow:hidden}
+    .hero:before{content:"";position:absolute;right:-180px;top:80px;width:480px;height:480px;background:radial-gradient(circle, rgba(170,106,88,.25), transparent 70%);filter:blur(5px)}
+    .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:44px;align-items:stretch}
+    .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--burgundy);font-weight:800;margin-bottom:18px}
+    h1{font-family:Georgia, 'Times New Roman', serif;font-weight:500;line-height:.92;margin:0;font-size:clamp(72px, 9vw, 138px);letter-spacing:-.075em;color:var(--ink)}
+    h1 span{display:block;color:var(--burgundy)}
+    .title-line{margin:22px 0 0;font-size:clamp(22px,3vw,40px);line-height:1.06;font-family:Georgia, 'Times New Roman', serif;letter-spacing:-.05em;max-width:740px;color:var(--deep-green)}
+    .hero-copy{font-size:18px;max-width:700px;color:rgba(33,24,21,.78);margin:18px 0 0}
+    .hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:46px;padding:12px 18px;border-radius:999px;border:1px solid var(--line);font-weight:750;letter-spacing:-.01em;box-shadow:0 10px 24px rgba(33,24,21,.07);background:rgba(255,249,241,.65)}
+    .btn.primary{background:var(--burgundy);border-color:var(--burgundy);color:var(--canvas)}
+    .btn.green{background:var(--deep-green);border-color:var(--deep-green);color:var(--canvas)}
+    .hero-meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;color:var(--muted);font-size:14px}
+    .chip{border:1px solid var(--line);background:rgba(255,249,241,.48);border-radius:999px;padding:8px 12px;display:inline-flex;align-items:center;gap:8px}
+    .hero-visual{position:relative;min-height:680px;border-radius:var(--radius-lg);overflow:hidden;background:var(--champagne);box-shadow:var(--shadow)}
+    .hero-visual .portrait{width:100%;height:100%;object-fit:cover;object-position:center 19%;filter:saturate(.96) contrast(1.02)}
+    .hero-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg, transparent 45%, rgba(33,24,21,.28));}
+    .floating-card{position:absolute;left:22px;right:22px;bottom:22px;z-index:2;background:rgba(247,237,225,.86);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.38);border-radius:24px;padding:18px;box-shadow:0 20px 50px rgba(33,24,21,.18)}
+    .floating-card p{margin:0;color:var(--muted);font-size:14px}
+    .floating-card strong{display:block;color:var(--ink);font-size:18px;margin-bottom:3px}
+    .impact-strip{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:36px}
+    .stat{border:1px solid var(--line);border-radius:22px;background:rgba(255,249,241,.55);padding:18px;min-height:130px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 30px rgba(33,24,21,.05)}
+    .stat .num{font-family:Georgia,serif;font-size:34px;line-height:1;color:var(--burgundy);letter-spacing:-.05em}
+    .stat .label{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:750;margin-top:12px;line-height:1.3}
+    section{padding:86px 0;border-top:1px solid var(--line)}
+    .section-head{display:flex;justify-content:space-between;gap:28px;align-items:flex-end;margin-bottom:34px}
+    .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--terracotta);font-weight:850;margin-bottom:10px}
+    h2{font-family:Georgia,'Times New Roman',serif;font-size:clamp(44px,5vw,76px);line-height:.96;letter-spacing:-.07em;font-weight:500;margin:0;color:var(--ink)}
+    .section-note{max-width:430px;color:var(--muted);font-size:16px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:34px;align-items:stretch}
+    .quote-card{background:var(--burgundy);color:var(--canvas);border-radius:var(--radius-lg);padding:34px;min-height:420px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .quote-card:before{content:"";position:absolute;right:-80px;bottom:-80px;width:260px;height:260px;border-radius:50%;background:rgba(247,237,225,.08)}
+    .quote-card .big{font-family:Georgia,serif;font-size:46px;line-height:1.02;letter-spacing:-.055em;margin:0;position:relative;z-index:1}
+    .quote-card .small{color:rgba(247,237,225,.75);max-width:440px;margin:24px 0 0;position:relative;z-index:1}
+    .system-card{background:rgba(255,249,241,.62);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--soft-shadow)}
+    .system-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .step{background:rgba(247,237,225,.75);border:1px solid var(--line);border-radius:20px;padding:18px;min-height:142px}
+    .step b{display:flex;align-items:center;gap:12px;font-size:15px;letter-spacing:-.01em;color:var(--deep-green)}
+    .step span{width:30px;height:30px;border-radius:50%;background:var(--sage-soft);display:grid;place-items:center;color:var(--burgundy);font-weight:850;font-size:12px;flex:0 0 auto}
+    .step p{margin:12px 0 0;color:var(--muted);font-size:14px;line-height:1.45}
+    .dashboard{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+    .dashboard-panel{background:var(--deep-green);color:var(--canvas);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .dashboard-panel:before{content:"";position:absolute;inset:auto -120px -160px auto;width:380px;height:380px;border-radius:50%;background:rgba(247,237,225,.08)}
+    .dashboard-panel h3, .visual-proof h3, .capabilities h3, .contact-card h3{font-family:Georgia,serif;font-size:36px;line-height:1;letter-spacing:-.055em;margin:0 0 18px}
+    .metric-buckets{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px;position:relative;z-index:1}
+    .bucket{border:1px solid rgba(247,237,225,.22);background:rgba(255,255,255,.06);border-radius:22px;padding:18px;min-height:164px}
+    .bucket .num{font-family:Georgia,serif;font-size:40px;line-height:1;letter-spacing:-.04em;margin-bottom:8px}
+    .bucket b{font-size:14px;text-transform:uppercase;letter-spacing:.08em}
+    .bucket p{margin:8px 0 0;color:rgba(247,237,225,.72);font-size:13px;line-height:1.45}
+    .visual-proof{background:rgba(255,249,241,.62);border:1px solid var(--line);border-radius:var(--radius-lg);padding:22px;box-shadow:var(--soft-shadow)}
+    .proof-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+    .proof-grid img{border-radius:18px;aspect-ratio:1.28/1;object-fit:cover;border:1px solid var(--line)}
+    .work-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+    .work-card{background:rgba(255,249,241,.7);border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 12px 30px rgba(33,24,21,.07);display:flex;flex-direction:column;min-height:430px}
+    .work-card .media{height:160px;background:var(--champagne);position:relative;overflow:hidden}
+    .work-card .media img{width:100%;height:100%;object-fit:cover}
+    .work-card .body{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1}
+    .work-card h3{font-size:20px;letter-spacing:-.04em;line-height:1.08;margin:0;color:var(--burgundy)}
+    .work-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.45}
+    .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+    .tag{font-size:10px;text-transform:uppercase;letter-spacing:.09em;font-weight:850;border:1px solid var(--line);border-radius:999px;padding:5px 7px;color:var(--deep-green);background:rgba(226,231,223,.55)}
+    .case-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+    .case-card{border-radius:var(--radius-lg);background:rgba(255,249,241,.72);border:1px solid var(--line);overflow:hidden;box-shadow:var(--soft-shadow)}
+    .case-card img{width:100%;aspect-ratio:1.72/1;object-fit:cover;border-bottom:1px solid var(--line)}
+    .case-body{padding:28px}
+    .case-body h3{font-size:32px;font-family:Georgia,serif;line-height:1;letter-spacing:-.05em;margin:0 0 14px;color:var(--burgundy)}
+    .case-body p{color:var(--muted);margin:0 0 18px}
+    .case-list{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+    .case-list li{display:grid;grid-template-columns:118px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line);font-size:14px}
+    .case-list b{color:var(--deep-green);text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+    .experience-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:24px}
+    .timeline{background:rgba(255,249,241,.62);border:1px solid var(--line);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--soft-shadow)}
+    .time-item{display:grid;grid-template-columns:112px 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+    .time-item:first-of-type{border-top:0;padding-top:0}
+    .year{color:var(--burgundy);font-weight:850;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+    .time-item h3{margin:0 0 6px;font-size:21px;line-height:1.1;letter-spacing:-.035em}
+    .time-item p{margin:0;color:var(--muted);font-size:14px}
+    .capabilities{background:var(--ink);color:var(--canvas);border-radius:var(--radius-lg);padding:28px;box-shadow:var(--shadow)}
+    .cap-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+    .cap{background:rgba(255,255,255,.06);border:1px solid rgba(247,237,225,.15);border-radius:18px;padding:16px;min-height:126px}
+    .cap b{font-size:14px;color:var(--champagne)}
+    .cap p{color:rgba(247,237,225,.72);font-size:13px;line-height:1.45;margin:8px 0 0}
+    .presence{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:stretch}
+    .presence .image-stack{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .presence img{width:100%;height:100%;object-fit:cover;border-radius:28px;border:1px solid var(--line);box-shadow:var(--soft-shadow)}
+    .presence-card{background:var(--burgundy);color:var(--canvas);border-radius:var(--radius-lg);padding:32px;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:space-between}
+    .presence-card h3{font-family:Georgia,serif;font-size:42px;line-height:1;letter-spacing:-.06em;margin:0}
+    .presence-card p{color:rgba(247,237,225,.78);font-size:15px}
+    .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+    .contact-card{background:var(--deep-green);color:var(--canvas);border-radius:var(--radius-lg);padding:34px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+    .contact-card:after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:rgba(255,255,255,.06)}
+    .contact-links{display:grid;gap:10px;margin-top:24px;position:relative;z-index:1}
+    .contact-links a,.contact-links div{border:1px solid rgba(247,237,225,.18);border-radius:16px;padding:13px 14px;background:rgba(255,255,255,.06);font-weight:700;color:var(--canvas);display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .work-socials{background:rgba(255,249,241,.72);border:1px solid var(--line);border-radius:var(--radius-lg);padding:34px;box-shadow:var(--soft-shadow)}
+    .social-row{display:grid;grid-template-columns:1fr;gap:12px;margin-top:20px}
+    .social-row a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);border-radius:18px;padding:14px 16px;background:rgba(247,237,225,.62);font-weight:800}
+    .social-row span{color:var(--muted);font-weight:650;font-size:13px;letter-spacing:0}
+    .qr-row{display:flex;gap:14px;align-items:center;margin-top:24px;flex-wrap:wrap}
+    .qr{background:var(--canvas);padding:10px;border-radius:16px;border:1px solid rgba(255,255,255,.25);width:108px}
+    footer{padding:32px 0 52px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media (max-width: 1040px){
+      .hero-grid,.about-grid,.dashboard,.case-layout,.experience-grid,.presence,.contact-wrap{grid-template-columns:1fr}
+      .impact-strip{grid-template-columns:repeat(3,1fr)}
+      .work-grid{grid-template-columns:repeat(2,1fr)}
+      .hero-visual{min-height:560px}
+      .nav-links{display:none}
+    }
+    @media (max-width: 640px){
+      .shell{width:min(100% - 28px, 1180px)}
+      .hero{padding-top:36px}
+      .impact-strip,.metric-buckets,.system-grid,.cap-grid,.work-grid,.presence .image-stack{grid-template-columns:1fr}
+      .section-head{display:block}
+      section{padding:64px 0}
+      h1{font-size:68px}
+      .case-list li,.time-item{grid-template-columns:1fr;gap:6px}
+      .hero-visual{min-height:500px}
+      .brand span{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="grain"></div>
+  <nav class="nav">
+    <div class="shell nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark">LZ</span><span>Lailani Zhulmi</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#impact">Impact</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact" class="nav-cta">Let's Talk</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <header class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">Growth Marketing - Digital Strategy - Creative Direction</div>
+          <h1>Lailani <span>Zhulmi</span></h1>
+          <p class="title-line">Creative-led. Data-backed. Built for full-funnel growth.</p>
+          <p class="hero-copy">I build marketing systems that connect acquisition, content, CRM, partnerships, and performance data into campaigns that move people - and move business metrics.</p>
+          <div class="hero-ctas">
+            <a class="btn primary" href="#work">View Selected Work</a>
+            <a class="btn green" href="assets/Lailani_Zhulmi_CV_Executive_ATS_2026.pdf" target="_blank">Download CV</a>
+            <a class="btn" href="mailto:lailanizhulmi94@gmail.com">Email Me</a>
+          </div>
+          <div class="hero-meta">
+            <span class="chip">Jakarta, Indonesia</span>
+            <a class="chip" href="https://www.linkedin.com/in/lailanizhulmi/" target="_blank">LinkedIn /in/lailanizhulmi</a>
+            <a class="chip" href="https://www.instagram.com/lailanizhulmi/" target="_blank">Instagram @lailanizhulmi</a>
+            <a class="chip" href="https://wa.me/6281315114491" target="_blank">+62 813 1511 4491</a>
+          </div>
+          <div class="impact-strip" aria-label="Selected impact metrics">
+            <div class="stat"><div class="num">7+</div><div class="label">Years in growth marketing</div></div>
+            <div class="stat"><div class="num">200K+</div><div class="label">Annual app installs supported</div></div>
+            <div class="stat"><div class="num">70%</div><div class="label">Festival sales via digital</div></div>
+            <div class="stat"><div class="num">19.5M+</div><div class="label">Festival content views</div></div>
+            <div class="stat"><div class="num">+80%</div><div class="label">Social engagement uplift</div></div>
+            <div class="stat"><div class="num">+25%</div><div class="label">Paid media ROI improvement</div></div>
+          </div>
+        </div>
+        <aside class="hero-visual">
+          <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Lailani Zhulmi" />
+          <div class="floating-card">
+            <strong>Growth Marketing & Digital Strategy Lead</strong>
+            <p>Fintech acquisition, brand activation, CRM, social ecosystems, performance media, event-led growth, and creative storytelling.</p>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="kicker">About</div><h2>How I think, build, and scale growth.</h2></div>
+          <p class="section-note">A simplified, recruiter-friendly view of my working style: strategy first, creative with intent, data as feedback, and execution that connects online and offline touchpoints.</p>
+        </div>
+        <div class="about-grid">
+          <div class="quote-card">
+            <div>
+              <p class="big">I turn attention into action - and campaigns into measurable momentum.</p>
+              <p class="small">My edge comes from blending a design-trained eye with growth marketing discipline: audience insight, channel planning, creative direction, performance optimization, and clear executive reporting.</p>
+            </div>
+            <div class="tags">
+              <span class="tag">Fintech</span><span class="tag">Banking</span><span class="tag">Events</span><span class="tag">CRM</span><span class="tag">Performance</span><span class="tag">Creative</span>
+            </div>
+          </div>
+          <div class="system-card">
+            <div class="kicker">My Growth System</div>
+            <div class="system-grid">
+              <div class="step"><b><span>01</span> Find the audience</b><p>Map user needs, objections, motivation, city behavior, community context, and campaign entry points.</p></div>
+              <div class="step"><b><span>02</span> Shape the message</b><p>Translate product goals into simple campaign narratives, education angles, hooks, and creative direction.</p></div>
+              <div class="step"><b><span>03</span> Activate channels</b><p>Connect paid media, social, CRM, KOL, media partners, website, and O2O activation into one funnel.</p></div>
+              <div class="step"><b><span>04</span> Convert attention</b><p>Drive installs, registrations, ticket sales, traffic, engagement, leads, and repeat intent through relevant touchpoints.</p></div>
+              <div class="step"><b><span>05</span> Read the data</b><p>Track CTR, CVR, CAC, CPC, ROI, installs, traffic, engagement, content response, and campaign learning.</p></div>
+              <div class="step"><b><span>06</span> Scale what works</b><p>Optimize budget, creative, audience, CRM, content cadence, and stakeholder reporting to improve outcomes.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="kicker">Impact Dashboard</div><h2>Numbers with a story behind them.</h2></div>
+          <p class="section-note">Instead of showing data as a long list, the portfolio groups it into three business stories: acquisition, activation, and communication.</p>
+        </div>
+        <div class="dashboard">
+          <div class="dashboard-panel">
+            <h3>Selected impact snapshot</h3>
+            <p style="color:rgba(247,237,225,.75);max-width:650px;margin:0">A compact overview of the outcomes I have supported across digital banking, paid media, social, CRM, festival ticketing, and creative business.</p>
+            <div class="metric-buckets">
+              <div class="bucket"><div class="num">+30%</div><b>New-user growth</b><p>Supported within 6 months after mobile banking relaunch through campaign and digital activation.</p></div>
+              <div class="bucket"><div class="num">70%</div><b>Ticket sales</b><p>Driven through digital channels across SampoernaFest ticketing, media partners, CRM, and conversion content.</p></div>
+              <div class="bucket"><div class="num">41K+</div><b>Festival visitors</b><p>Reached across 4 cities through digital campaigns, event-led growth, and O2O activation.</p></div>
+              <div class="bucket"><div class="num">95%+</div><b>Client satisfaction</b><p>Maintained through Dara Kitchen Set's client management, design visualization, and delivery coordination.</p></div>
+            </div>
+          </div>
+          <div class="visual-proof">
+            <h3>Visual proof points</h3>
+            <p style="color:var(--muted);margin:0">Campaign dashboards and portfolio visuals can be expanded into deeper case studies in the final HTML.</p>
+            <div class="proof-grid">
+              <img src="assets/smb_impact.jpg" alt="Sampoerna Mobile Banking impact dashboard" />
+              <img src="assets/sampoernafest_impact.jpg" alt="SampoernaFest impact dashboard" />
+              <img src="assets/social_impact.jpg" alt="Social and CRM impact dashboard" />
+              <img src="assets/mc_summary.jpg" alt="MC and Voice Over career summary" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="kicker">Selected Work</div><h2>Five stories that show how I build growth.</h2></div>
+          <p class="section-note">Each project is simplified into a portfolio card: what it is, what I owned, what channel I used, and what kind of outcome it created.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div class="media"><img src="assets/smb_channels.jpg" alt="Sampoerna Mobile Banking project" /></div>
+            <div class="body"><h3>Sampoerna Mobile Banking</h3><p>Building trust, acquisition, education, CRM, and performance loops for a digital banking product.</p><div class="tags"><span class="tag">Acquisition</span><span class="tag">CRM</span><span class="tag">Paid Media</span></div></div>
+          </article>
+          <article class="work-card">
+            <div class="media"><img src="assets/festival_crowd.jpg" alt="SampoernaFest crowd" /></div>
+            <div class="body"><h3>SampoernaFest</h3><p>Scaling a reward campaign into a multi-city ticketed festival with digital ticketing and media partner activation.</p><div class="tags"><span class="tag">Ticketing</span><span class="tag">Events</span><span class="tag">Partnership</span></div></div>
+          </article>
+          <article class="work-card">
+            <div class="media"><img src="assets/sf_instagram.jpg" alt="SampoernaFest social ecosystem" /></div>
+            <div class="body"><h3>Social & CRM Ecosystem</h3><p>Making banking and festival content feel clearer, more human, and more conversion-focused.</p><div class="tags"><span class="tag">Social</span><span class="tag">UGC</span><span class="tag">Lifecycle</span></div></div>
+          </article>
+          <article class="work-card">
+            <div class="media"><img src="assets/dara_render.jpg" alt="Dara Kitchen Set project" /></div>
+            <div class="body"><h3>Dara Kitchen Set</h3><p>Turning client briefs, room measurements, 3D visualization, and client trust into built spaces.</p><div class="tags"><span class="tag">Business</span><span class="tag">3D Visual</span><span class="tag">Client</span></div></div>
+          </article>
+          <article class="work-card">
+            <div class="media"><img src="assets/hero_event.jpg" alt="Lailani hosting event" /></div>
+            <div class="body"><h3>MC & Voice Over</h3><p>Delivering brand messages through live hosting, voice, storytelling, and event presence.</p><div class="tags"><span class="tag">MC</span><span class="tag">VO</span><span class="tag">Storytelling</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="cases">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="kicker">Case Study Preview</div><h2>Designed to be scannable, not overwhelming.</h2></div>
+          <p class="section-note">For the final website, every case can open into a deeper section. On the one-page version, the preview keeps it compact and recruiter-friendly.</p>
+        </div>
+        <div class="case-layout">
+          <article class="case-card">
+            <img src="assets/sampoernafest_impact.jpg" alt="SampoernaFest impact summary" />
+            <div class="case-body"><h3>SampoernaFest Digital Ticketing & Activation</h3><p>Transformed festival communication into a digital sales engine across paid media, CRM, media partner codes, social content, and O2O activation.</p><ul class="case-list"><li><b>Role</b><span>Digital Activation Manager - Multi-City Growth Campaign</span></li><li><b>Focus</b><span>Ticket sales, awareness, campaign momentum, media partner amplification</span></li><li><b>Impact</b><span>70% ticket sales via digital, 41K+ visitors across 4 cities, 19.5M+ content views</span></li></ul></div>
+          </article>
+          <article class="case-card">
+            <img src="assets/smb_impact.jpg" alt="Sampoerna Mobile Banking impact summary" />
+            <div class="case-body"><h3>Sampoerna Mobile Banking Growth Engine</h3><p>Built campaign communication, acquisition assets, CRM journeys, product education, and performance reporting for mobile banking growth.</p><ul class="case-list"><li><b>Role</b><span>Growth Marketing & Brand Communication Lead</span></li><li><b>Focus</b><span>Acquisition, activation, trust-building, lifecycle marketing, performance optimization</span></li><li><b>Impact</b><span>200K+ annual app installs supported, +30% new-user growth, +25% ROI improvement</span></li></ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="presence">
+      <div class="shell presence">
+        <div class="image-stack">
+          <img src="assets/leadership.jpg" alt="Lailani leading session" />
+          <img src="assets/mc_stage.jpg" alt="Lailani on stage" />
+        </div>
+        <div class="presence-card">
+          <div><div class="kicker" style="color:var(--champagne)">Voice & Presence</div><h3>Communication that works on screen, on stage, and across teams.</h3><p>Beyond digital execution, my MC and voice-over work strengthens how I communicate with audiences, stakeholders, communities, and cross-functional teams.</p></div>
+          <div class="tags"><span class="tag" style="background:rgba(255,255,255,.08);color:var(--canvas);border-color:rgba(255,255,255,.18)">Public Speaking</span><span class="tag" style="background:rgba(255,255,255,.08);color:var(--canvas);border-color:rgba(255,255,255,.18)">Brand Storytelling</span><span class="tag" style="background:rgba(255,255,255,.08);color:var(--canvas);border-color:rgba(255,255,255,.18)">Live Events</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="kicker">Experience & Capabilities</div><h2>From creative execution to growth leadership.</h2></div>
+          <p class="section-note">The timeline is intentionally short so the reader sees career direction fast: design foundation, digital growth, fintech leadership, business, and live communication.</p>
+        </div>
+        <div class="experience-grid">
+          <div class="timeline">
+            <div class="time-item"><div class="year">2023 - Present</div><div><h3>Fintech Marketing Manager - Bank Sahabat Sampoerna</h3><p>Leading integrated growth across acquisition, CRM, paid media, social, partnerships, events, reporting, and team rhythm.</p></div></div>
+            <div class="time-item"><div class="year">2021 - 2023</div><div><h3>Digital Marketing Specialist - Bank Sahabat Sampoerna</h3><p>Led mobile banking rebrand, digital campaigns, performance marketing, CRM, analytics, and lifecycle communication.</p></div></div>
+            <div class="time-item"><div class="year">2017 - 2021</div><div><h3>Creative Designer - Banking & Financial Services</h3><p>Built brand, digital, and campaign assets with strong visual consistency and conversion purpose.</p></div></div>
+            <div class="time-item"><div class="year">2019 - Present</div><div><h3>Founder & Marketing Lead - Dara Kitchen Set</h3><p>Built a creative business across leads, sales, visualization, client management, production coordination, and content.</p></div></div>
+            <div class="time-item"><div class="year">2018 - Present</div><div><h3>Freelance MC & Voice Talent</h3><p>Hosted corporate events and delivered voice-over work for brand, commercial, and event communication.</p></div></div>
+          </div>
+          <div class="capabilities">
+            <h3>What I can do for your brand</h3>
+            <div class="cap-grid">
+              <div class="cap"><b>Growth Strategy</b><p>Full-funnel acquisition, GTM execution, customer journey, campaign architecture, and conversion planning.</p></div>
+              <div class="cap"><b>Performance Marketing</b><p>Google, Meta, TikTok, audience segmentation, A/B testing, paid media optimization, and reporting.</p></div>
+              <div class="cap"><b>CRM & Lifecycle</b><p>Email, push, SMS, retention journeys, customer education, activation, and repeat transaction intent.</p></div>
+              <div class="cap"><b>Social Ecosystem</b><p>Content pillars, UGC, interactive formats, community stories, social proof, and campaign amplification.</p></div>
+              <div class="cap"><b>Brand Activation</b><p>KOL, affiliate, media partner, community activation, event-led growth, and O2O campaign execution.</p></div>
+              <div class="cap"><b>Creative Direction</b><p>Campaign concepts, copy direction, visual storytelling, presentation decks, and brand communication assets.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="shell">
+        <div class="section-head">
+          <div><div class="kicker">Contact</div><h2>Let’s build something worth clicking, sharing, and scaling.</h2></div>
+          <p class="section-note">This one-page scroll format keeps every important detail accessible without making people jump through separate pages.</p>
+        </div>
+        <div class="contact-wrap">
+          <div class="contact-card">
+            <h3>Reach me directly</h3>
+            <p style="color:rgba(247,237,225,.78);max-width:560px">Open to growth marketing, digital strategy, creative direction, brand activation, and global-facing marketing opportunities.</p>
+            <div class="contact-links">
+              <a href="mailto:lailanizhulmi94@gmail.com"><span>Email</span><span>lailanizhulmi94@gmail.com</span></a>
+              <a href="tel:+6281315114491"><span>Phone / WhatsApp</span><span>+62 813 1511 4491</span></a>
+              <a href="https://www.linkedin.com/in/lailanizhulmi/" target="_blank"><span>LinkedIn</span><span>/in/lailanizhulmi</span></a>
+              <a href="https://www.instagram.com/lailanizhulmi/" target="_blank"><span>Instagram</span><span>@lailanizhulmi</span></a>
+              <a href="https://www.threads.com/@lailanizhulmi" target="_blank"><span>Threads</span><span>@lailanizhulmi</span></a>
+              <div><span>Location</span><span>Jakarta, Indonesia</span></div>
+            </div>
+            <div class="qr-row">
+              <img class="qr" src="assets/qr_linkedin.png" alt="LinkedIn QR" />
+              <img class="qr" src="assets/qr_whatsapp.png" alt="WhatsApp QR" />
+              <span style="color:rgba(247,237,225,.7);font-size:13px;max-width:300px">QRs can be used in the website footer, PDF portfolio, or LinkedIn banner.</span>
+            </div>
+          </div>
+          <div class="work-socials">
+            <div class="kicker">Brand channels</div>
+            <h3 style="font-family:Georgia,serif;font-size:36px;line-height:1;letter-spacing:-.055em;margin:0">Social media kerjaan & portfolio channels</h3>
+            <p style="color:var(--muted);margin:14px 0 0">These links can support your proof of work, especially for campaign, content, festival, and business credibility.</p>
+            <div class="social-row">
+              <a href="https://www.instagram.com/sampoerna.fest/" target="_blank">SampoernaFest <span>@sampoerna.fest</span></a>
+              <a href="https://www.instagram.com/sampoerna.mobilebanking/" target="_blank">Sampoerna Mobile Banking <span>@sampoerna.mobilebanking</span></a>
+              <a href="https://www.instagram.com/dara.kitchenset/" target="_blank">Dara Kitchen Set <span>@dara.kitchenset</span></a>
+            </div>
+            <div style="margin-top:24px;border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:14px">Recommended final additions: 1 showreel link, 3 testimonials with permission, and clearer labels for confidential vs public campaign data.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="shell footer-inner">
+      <span>© 2026 Lailani Zhulmi. One-page portfolio concept.</span>
+      <span>Growth Marketing - Digital Strategy - Creative Direction - CRM - Performance Media</span>
+    </div>
+  </footer>
+</body>
+</html>
